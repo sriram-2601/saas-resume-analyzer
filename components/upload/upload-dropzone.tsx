@@ -50,7 +50,7 @@ export function UploadDropzone() {
             // 1. Upload to Storage
             const fileExt = file.name.split('.').pop()
             const fileName = `${user.id}/${Date.now()}.${fileExt}`
-            const { error: uploadError, data: uploadData } = await supabase.storage
+            const { error: uploadError } = await supabase.storage
                 .from('documents')
                 .upload(fileName, file)
 

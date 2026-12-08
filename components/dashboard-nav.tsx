@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
-import { LayoutDashboard, FileText, CreditCard, Settings, FolderOpen } from 'lucide-react'
+import { LayoutDashboard, CreditCard, Settings, FolderOpen } from 'lucide-react'
 
 const items = [
     {
@@ -16,11 +16,11 @@ const items = [
         href: '/dashboard/documents',
         icon: FolderOpen,
     },
-    // {
-    //     title: 'Billing',
-    //     href: '/dashboard/billing',
-    //     icon: CreditCard,
-    // },
+    {
+        title: 'Billing',
+        href: '/dashboard/billing',
+        icon: CreditCard,
+    },
     {
         title: 'Settings',
         href: '/dashboard/settings',

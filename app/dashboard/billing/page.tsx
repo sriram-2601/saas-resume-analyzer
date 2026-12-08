@@ -1,7 +1,7 @@
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card'
 import { createClient } from '@/lib/supabase/server'
-import { Check, CreditCard, Loader2 } from 'lucide-react'
+import { Check } from 'lucide-react'
 import BillingButton from './billing-button' // Client component
 
 export const dynamic = 'force-dynamic'

@@ -57,7 +57,7 @@ export async function POST(request: NextRequest) {
             .eq('user_id', user.id)
             .single()
 
-        const isPro = true; // subscription?.plan === 'pro' && subscription?.status === 'active'
+        const isPro = subscription?.plan === 'pro' && subscription?.status === 'active'
         // Default limit 5 for free, unlimited for pro
         const limit = isPro ? Infinity : 5
 
